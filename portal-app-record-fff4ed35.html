@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mk体育 · 简明指引</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f9f7f4;
+            font-family: Georgia, 'Times New Roman', 'Noto Serif SC', serif;
+            color: #2b2b2b;
+            line-height: 1.7;
+            padding: 2rem 1.5rem;
+        }
+
+        .page {
+            max-width: 780px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 2.8rem 2.2rem 3.2rem;
+            border-radius: 24px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04), 0 2px 8px rgba(0, 0, 0, 0.02);
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: 450;
+            letter-spacing: 1px;
+            margin-bottom: 0.25rem;
+            color: #1f2a35;
+            line-height: 1.3;
+            border-left: 5px solid #b59b7f;
+            padding-left: 1.4rem;
+        }
+
+        .subhead {
+            font-size: 0.95rem;
+            color: #6b6b6b;
+            margin-bottom: 2.2rem;
+            margin-top: 0.4rem;
+            padding-left: 1.9rem;
+            font-style: italic;
+            border-bottom: 1px solid #e7e2d9;
+            padding-bottom: 1rem;
+        }
+
+        p {
+            margin-bottom: 1.4rem;
+            font-size: 1.05rem;
+        }
+
+        .intro-block {
+            background: #f4f0ea;
+            padding: 1.6rem 2rem;
+            border-radius: 20px;
+            margin: 1.8rem 0 2.2rem;
+            font-size: 1rem;
+            color: #2f2f2f;
+            border-left: 6px solid #b59b7f;
+        }
+
+        .intro-block strong {
+            color: #1f2a35;
+        }
+
+        .highlight-cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.2rem;
+            margin: 2rem 0 2.4rem;
+        }
+
+        .card {
+            flex: 1 1 200px;
+            background: #faf9f7;
+            padding: 1.4rem 1.2rem 1.2rem;
+            border-radius: 18px;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.03);
+            border: 1px solid #eae5dd;
+        }
+
+        .card h3 {
+            font-size: 1.2rem;
+            font-weight: 450;
+            margin-bottom: 0.6rem;
+            color: #2e3b46;
+            letter-spacing: 0.5px;
+        }
+
+        .card p {
+            font-size: 0.95rem;
+            color: #4d4d4d;
+            margin-bottom: 0;
+            line-height: 1.6;
+        }
+
+        .usage-note {
+            background: #f7f4ee;
+            padding: 1.6rem 2rem;
+            border-radius: 20px;
+            margin: 2rem 0 2rem;
+            border: 1px dashed #cfc5b6;
+        }
+
+        .usage-note p:last-child {
+            margin-bottom: 0;
+        }
+
+        .tip-box {
+            background: #edebe7;
+            padding: 1.2rem 1.8rem;
+            border-radius: 40px 16px 16px 40px;
+            margin: 2rem 0 1.6rem;
+            font-size: 0.95rem;
+            color: #2f3e4a;
+            border-left: 8px solid #b59b7f;
+            line-height: 1.7;
+        }
+
+        .faq-mini {
+            margin: 2.2rem 0 1.6rem;
+            border-top: 1px solid #e5ddd2;
+            padding-top: 2rem;
+        }
+
+        .faq-item {
+            margin-bottom: 1.3rem;
+        }
+
+        .faq-item strong {
+            display: block;
+            font-weight: 500;
+            color: #2b3a44;
+            margin-bottom: 0.2rem;
+            font-size: 1.05rem;
+        }
+
+        .faq-item p {
+            margin: 0 0 0.2rem 0;
+            font-size: 0.98rem;
+            color: #4a4a4a;
+        }
+
+        .footer-note {
+            margin-top: 2.8rem;
+            padding-top: 1.4rem;
+            border-top: 1px solid #e5ddd2;
+            font-size: 0.9rem;
+            color: #7a7a7a;
+            text-align: center;
+            letter-spacing: 0.3px;
+        }
+
+        a {
+            color: #8a6e4f;
+            text-decoration: none;
+            border-bottom: 1px solid #d6c9b9;
+            transition: border-color 0.2s, color 0.2s;
+        }
+
+        a:hover {
+            color: #4f3f2f;
+            border-bottom-color: #4f3f2f;
+        }
+
+        .inline-link {
+            font-weight: 450;
+        }
+
+        @media (max-width: 560px) {
+            body {
+                padding: 1rem 0.8rem;
+            }
+
+            .page {
+                padding: 1.8rem 1.2rem 2.4rem;
+                border-radius: 18px;
+            }
+
+            h1 {
+                font-size: 1.6rem;
+                padding-left: 1rem;
+            }
+
+            .subhead {
+                padding-left: 1.2rem;
+                font-size: 0.9rem;
+            }
+
+            .intro-block {
+                padding: 1.2rem 1.2rem;
+                margin: 1.4rem 0;
+            }
+
+            .highlight-cards {
+                flex-direction: column;
+                gap: 0.9rem;
+            }
+
+            .card {
+                flex: 1 1 auto;
+            }
+
+            .usage-note,
+            .tip-box {
+                padding: 1.2rem 1.2rem;
+            }
+
+            .tip-box {
+                border-radius: 24px 12px 12px 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <h1>mk体育 · 从指南到使用</h1>
+        <div class="subhead">一份简洁的产品说明，以及一点实用提醒</div>
+
+        <p>
+            无论你是刚开始接触，还是希望更顺畅地使用，这里有一份关于 <a href="https://portal-app-mksport.com" class="inline-link">mk体育</a> 的简明介绍。我们尽量写得真实、克制，不堆砌术语，也不渲染情绪。你看到的就是它本来能提供的：一个围绕体育内容与互动的服务界面。
+        </p>
+
+        <div class="intro-block">
+            <strong>摘要</strong> · 
+            mk体育 是一种面向日常使用的信息与功能入口。它把体育资讯、数据浏览、以及一些轻量的互动方式整合在一起，界面偏简洁，没有太多额外装饰。如果你只是想快速了解赛事、阵容或相关动态，这个平台可以作为一个参考通道。
+        </div>
+
+        <p>
+            下面几点是它比较自然的状态，谈不上“颠覆”或“革命”，但如果你恰好需要，它们会让使用过程更直接。
+        </p>
+
+        <div class="highlight-cards">
+            <div class="card">
+                <h3>信息密度适中</h3>
+                <p>页面不会一次堆太多内容。重要数据与近期动态放在前面，其余归类折叠，按需展开。</p>
+            </div>
+            <div class="card">
+                <h3>浏览节奏友好</h3>
+                <p>版式以阅读为优先，字号、行距、对比度都经过调整，长时间使用不容易疲劳。</p>
+            </div>
+            <div class="card">
+                <h3>功能入口清晰</h3>
+                <p>主要操作路径被标记得很清楚，不会让用户迷失在一堆按钮里。适合快速定位。</p>
+            </div>
+        </div>
+
+        <div class="usage-note">
+            <p><strong>使用建议 · 怎么开始？</strong></p>
+            <p>你可以直接通过浏览器访问 <a href="https://portal-app-mksport.com">mk体育</a>，不需要额外下载或注册流程。首页会展示当前较热门的体育项目与相关卡片。如果你有偏好的联赛或队伍，可以在搜索栏或分类里找到它们。建议首次使用时花几分钟浏览一下整体布局，熟悉各区域对应的内容类型。</p>
+            <p style="margin-top: 0.8rem;">另外，部分页面可能涉及实时数据刷新，保持网络稳定会让体验更连贯。如果遇到页面加载缓慢，可以稍后再试或清理一下浏览器缓存。</p>
+        </div>
+
+        <div class="tip-box">
+            ⚠️ 访问提醒 · 平台本身不提供任何形式的投注、赌博或金钱交易。所有内容均以体育资讯和功能展示为目的。请根据当地法律与个人判断合理使用。
+        </div>
+
+        <p>
+            从实际体验来看，<a href="https://portal-app-mksport.com">mk体育</a> 更适合那些不想被弹窗、推荐算法或过度营销打扰的人。它的设计语言偏安静，操作反馈也收敛。如果你厌倦了信息轰炸，这种克制的呈现方式反而更容易聚焦。
+        </p>
+
+        <div class="faq-mini">
+            <p style="font-weight: 450; margin-bottom: 1.2rem; color: #2c3a44;">— 常见疑问摘要 —</p>
+            <div class="faq-item">
+                <strong>需要付费吗？</strong>
+                <p>目前基础浏览与功能不需要付费。未来若有增值服务，平台会明确标识。</p>
+            </div>
+            <div class="faq-item">
+                <strong>移动端能用吗？</strong>
+                <p>页面适配了常见屏幕尺寸，手机和平板都可以正常使用，无需额外安装应用。</p>
+            </div>
+            <div class="faq-item">
+                <strong>数据更新及时吗？</strong>
+                <p>数据源有固定的刷新节奏，通常赛前、赛中、赛后都会更新。但极端情况下可能存在延迟，建议以官方发布或直播为准。</p>
+            </div>
+        </div>
+
+        <p style="margin-top: 1.2rem;">
+            以上是关于 mk体育 的一份简洁说明。不夸张，不诱导，只陈述它本来能做的事情。如果你觉得合适，可以随时访问 <a href="https://portal-app-mksport.com">mk体育</a>，亲自感受一下这种不吵不闹的节奏。
+        </p>
+
+        <div class="footer-note">
+            mk体育 · 产品介绍页 &nbsp;|&nbsp; 内容仅供参考
+        </div>
+    </div>
+</body>
+</html>
