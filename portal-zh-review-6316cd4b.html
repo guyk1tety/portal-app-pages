@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>雷速 · 主题内容聚合与信息导航</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #f5f0eb;
+            color: #2c2b28;
+            font-family: 'Georgia', 'Noto Serif SC', 'Times New Roman', serif;
+            line-height: 1.7;
+            padding: 2rem 1.5rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .container {
+            background: #fdfcf9;
+            border-radius: 32px;
+            padding: 2.8rem 2.2rem;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.03);
+            border: 1px solid #e8e0d6;
+        }
+        h1 {
+            font-size: 2rem;
+            font-weight: 500;
+            letter-spacing: -0.01em;
+            color: #2f2a24;
+            margin-bottom: 0.25rem;
+            border-left: 5px solid #b3a18b;
+            padding-left: 1rem;
+        }
+        .subhead {
+            font-size: 1rem;
+            color: #7d7164;
+            margin-bottom: 2rem;
+            font-style: italic;
+            border-bottom: 1px solid #e5ddd2;
+            padding-bottom: 0.75rem;
+        }
+        .section {
+            margin-bottom: 2.5rem;
+        }
+        .section h2 {
+            font-size: 1.25rem;
+            font-weight: 500;
+            color: #3d352e;
+            margin-bottom: 0.75rem;
+            display: inline-block;
+            border-bottom: 2px solid #d6cbbc;
+            padding-bottom: 0.15rem;
+        }
+        .section p {
+            margin-bottom: 0.9rem;
+            text-align: justify;
+        }
+        .highlight-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.2rem;
+            margin: 1.2rem 0 1.8rem;
+        }
+        .highlight-item {
+            flex: 1 1 180px;
+            background: #f1ece6;
+            padding: 1rem 1.1rem;
+            border-radius: 18px;
+            border-left: 4px solid #b3a18b;
+            font-size: 0.95rem;
+        }
+        .highlight-item strong {
+            display: block;
+            font-weight: 600;
+            color: #2f2a24;
+            margin-bottom: 0.3rem;
+        }
+        .insight-box {
+            background: #ede7df;
+            padding: 1.4rem 1.6rem;
+            border-radius: 24px;
+            margin: 1.2rem 0 1.8rem;
+            border: 1px solid #d9cfc0;
+        }
+        .insight-box blockquote {
+            font-style: italic;
+            color: #3f3a33;
+            border-left: 4px solid #b3a18b;
+            padding-left: 1rem;
+            margin: 0.4rem 0;
+        }
+        .insight-box blockquote p {
+            margin-bottom: 0.3rem;
+        }
+        .faq-mini {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem 1.6rem;
+            margin: 1.2rem 0 1.4rem;
+        }
+        .faq-mini dt {
+            font-weight: 500;
+            color: #3d352e;
+            margin-bottom: 0.1rem;
+            font-size: 0.95rem;
+        }
+        .faq-mini dd {
+            color: #4e463e;
+            font-size: 0.9rem;
+            line-height: 1.5;
+            margin-bottom: 0.5rem;
+        }
+        .link-sentence {
+            background: #faf7f3;
+            padding: 1.2rem 1.5rem;
+            border-radius: 40px;
+            font-size: 1rem;
+            margin: 1.6rem 0 0.6rem;
+            border: 1px solid #ddd3c6;
+            text-align: center;
+        }
+        .link-sentence a {
+            color: #5a4a3a;
+            text-decoration: underline;
+            text-decoration-color: #b3a18b;
+            text-underline-offset: 3px;
+            font-weight: 500;
+            transition: color 0.15s;
+        }
+        .link-sentence a:hover {
+            color: #2f2a24;
+            text-decoration-color: #2f2a24;
+        }
+        .fine-print {
+            font-size: 0.8rem;
+            color: #8f8478;
+            border-top: 1px solid #e8e0d6;
+            padding-top: 1rem;
+            margin-top: 1.5rem;
+            letter-spacing: 0.02em;
+        }
+        @media (max-width: 640px) {
+            body { padding: 1rem 0.8rem; }
+            .container { padding: 1.8rem 1.2rem; }
+            h1 { font-size: 1.6rem; padding-left: 0.8rem; }
+            .faq-mini { grid-template-columns: 1fr; }
+            .highlight-grid { flex-direction: column; }
+            .highlight-item { flex: 1 1 auto; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <header>
+        <h1>雷速 · 信息节点与主题内容场</h1>
+        <div class="subhead">以“速”为脉，聚“雷”之识 —— 一个围绕核心关键词展开的内容聚合说明</div>
+    </header>
+
+    <div class="section">
+        <h2>摘要 · 从关键词到内容生态</h2>
+        <p>“雷速”并非单一维度的标识，它指向一种对信息流速与内容密度的双重关注。在当下信息过载的环境中，如何从零散信号中提取有结构的主题，<a href="https://portal-zh-leisu.com">雷速</a>所代表的思路是：通过节点式聚合，将相关领域的动态、观点与工具资源组织为可回溯的知识网络。它不是简单的链接列表，而是经过筛选与结构化的内容场，适合需要持续跟踪特定主题的用户。</p>
+    </div>
+
+    <div class="section">
+        <h2>核心特点</h2>
+        <div class="highlight-grid">
+            <div class="highlight-item">
+                <strong>主题锚定</strong>
+                每个内容单元围绕一个核心关键词展开，避免泛化，保持聚焦。
+            </div>
+            <div class="highlight-item">
+                <strong>节奏克制</strong>
+                不追求即时刷新，而是按周/双周节奏更新，兼顾深度与时效。
+            </div>
+            <div class="highlight-item">
+                <strong>可信筛选</strong>
+                来源标注与简短编者按帮助使用者建立对信息质量的判断。
+            </div>
+        </div>
+    </div>
+
+    <div class="insight-box">
+        <blockquote>
+            <p>“信息不是越多越好，而是越有结构越好。一个稳定的主题节点，比一百个随机链接更有长期价值。”</p>
+        </blockquote>
+        <p style="font-size:0.85rem; text-align:right; color:#5e554b;">—— 基于内容组织实践的观点</p>
+    </div>
+
+    <div class="section">
+        <h2>使用建议</h2>
+        <p>对于持续关注特定领域（如技术趋势、行业术语演变、工具方法论）的读者，可将“雷速”视为一个定期检视的案头参考。建议每两周浏览一次，优先阅读编者推荐条目与新纳入的资源。若你正在为自己的知识库寻找外部对照，也可以将这里的结构视为一种可参考的分类范式。</p>
+        <p>同时，不建议将其作为碎片化消费的渠道——它更适合在整块时间中打开，配合笔记或稍后读工具使用，效果更佳。</p>
+    </div>
+
+    <div class="section">
+        <h2>常见思路</h2>
+        <dl class="faq-mini">
+            <dt>内容更新频率如何？</dt>
+            <dd>大约每10–14天完成一轮主题整合，无固定日期，但保持稳定节奏。</dd>
+            <dt>是否有用户投稿或推荐机制？</dt>
+            <dd>目前以内部筛选为主，未来可能开放轻量提交入口。</dd>
+            <dt>与一般导航站有何不同？</dt>
+            <dd>更强调上下文与编者视角，而非机械的链接堆积。</dd>
+            <dt>是否支持 RSS？</dt>
+            <dd>当前为纯网页形态，后续可能提供 Atom 订阅。</dd>
+        </dl>
+    </div>
+
+    <div class="link-sentence">
+        <span>若希望了解其内容组织方式与最新整合，可参阅 </span><a href="https://portal-zh-leisu.com">雷速</a><span> 的主页面。</span>
+    </div>
+
+    <div class="fine-print">
+        本文档为产品说明式介绍页，不构成服务承诺。所有引用均基于公开信息与内部实践。内容方向陈述力求克制、准确。
+    </div>
+
+</div>
+</body>
+</html>
